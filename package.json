@@ -45,7 +45,7 @@
     "test:exercise": "tsx --test tests/document-review*.test.ts"
   },
   "dependencies": {
-    "@fastify/static": "10.1.7",
+    "@fastify/static": "10.1.12",
     "@temporalio/activity": "1.24.0",
     "@temporalio/client": "1.24.0",
     "@temporalio/common": "1.24.0",
